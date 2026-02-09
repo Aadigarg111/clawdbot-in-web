@@ -7,8 +7,8 @@ import httpProxy from 'http-proxy';
 const PORT = Number(process.env.PORT || 18800);
 const UPSTREAM = process.env.UPSTREAM || 'http://127.0.0.1:18789';
 
-const USERNAME = process.env.LOGIN_USER || 'aadi';
-const PASSWORD = process.env.LOGIN_PASS || 'Aadi@6350';
+const USERNAME = process.env.LOGIN_USER || '';
+const PASSWORD = process.env.LOGIN_PASS || '';
 const COOKIE_NAME = process.env.COOKIE_NAME || 'oc_session';
 const SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 const SESSION_TTL_MS = Number(process.env.SESSION_TTL_MS || String(7 * 24 * 3600 * 1000));
